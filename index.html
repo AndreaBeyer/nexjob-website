@@ -8,6 +8,7 @@
   <title>Nexjob — Suivi de candidatures et CV adapté</title>
   <link rel="icon" type="image/png" href="assets/nexjob.png">
   <link rel="stylesheet" href="styles.css">
+  <style>.play-button:disabled{max-width:100%;gap:10px;border:0;background:#e8e4f6;color:#51486c;font:inherit;font-weight:700;text-align:left;cursor:default}.play-status{font-size:.88rem;color:var(--muted);margin:12px 0 0}</style>
 </head>
 <body>
   <header class="wrap top">
@@ -20,7 +21,10 @@
         <p class="eyebrow">Suivi de candidatures</p>
         <h1 id="titre">Postulez.<br><em>Gardez le fil.</em></h1>
         <p class="intro">Gardez vos offres au même endroit, adaptez votre CV à chaque poste et sachez quand relancer après un envoi.</p>
-        <p class="intro">Nexjob n’est pas encore disponible sur le Google Play Store.</p>
+        <button class="button play-button" type="button" disabled aria-describedby="play-status">
+          <span aria-hidden="true">▶</span> Découvrir sur Google Play
+        </button>
+        <p class="play-status" id="play-status">Nexjob n’est pas encore disponible sur le Google Play Store.</p>
       </div>
       <figure class="visual">
         <div class="mock">
