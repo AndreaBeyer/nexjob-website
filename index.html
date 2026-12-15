@@ -8,7 +8,10 @@
   <title>Nexjob — Suivi de candidatures et CV adapté</title>
   <link rel="icon" type="image/png" href="assets/nexjob.png">
   <link rel="stylesheet" href="styles.css">
-  <style>.play-button:disabled{max-width:100%;gap:10px;border:0;background:#e8e4f6;color:#51486c;font:inherit;font-weight:700;text-align:left;cursor:default}.play-status{font-size:.88rem;color:var(--muted);margin:12px 0 0}</style>
+  <style>.play-button:disabled{max-width:100%;gap:10px;border:0;background:#e8e4f6;color:#51486c;font:inherit;font-weight:700;text-align:left;cursor:default}.play-status{font-size:.88rem;color:var(--muted);margin:12px 0 0}
+    .feature-pair{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+    @media(max-width:740px){.feature-pair{grid-template-columns:minmax(0,1fr)}}
+  </style>
   <link rel="alternate" hreflang="en" href="en/">
 </head>
 <body>
@@ -49,7 +52,10 @@
         <article><span aria-hidden="true">01</span><h3>Un tableau de bord pour vos offres</h3><p>Enregistrez les postes qui vous intéressent et retrouvez le statut de chaque candidature, de la préparation à l’entretien.</p></article>
         <article><span aria-hidden="true">02</span><h3>Un CV et une lettre pour chaque poste</h3><p>Avec votre clé Gemini, adaptez votre CV à l’offre et rédigez une lettre de motivation personnalisée. Relisez et modifiez les deux documents, puis exportez le CV en PDF ou en PowerPoint et la lettre en Word.</p></article>
         <article><span aria-hidden="true">03</span><h3>Un rappel au bon moment</h3><p>Le délai de relance démarre quand vous marquez la candidature comme envoyée. Nexjob vous la rappelle à J+10, sans envoyer de message à votre place.</p></article>
-        <article style="grid-column:1 / -1"><span aria-hidden="true">04</span><h3>Vos candidatures dans un fichier Excel</h3><p>Exportez toutes vos candidatures dans un fichier Excel (.xlsx). Vous pouvez le conserver ou le partager si France Travail vous demande un récapitulatif de vos démarches. Aucun envoi automatique.</p></article>
+        <div class="feature-pair">
+          <article><span aria-hidden="true">04</span><h3>Vos candidatures dans un fichier Excel</h3><p>Exportez toutes vos candidatures dans un fichier Excel (.xlsx). Vous pouvez le conserver ou le partager si France Travail vous demande un récapitulatif de vos démarches. Aucun envoi automatique.</p></article>
+          <article><span aria-hidden="true">05</span><h3>Gardez une copie PDF de l’offre</h3><p>Conservez l’annonce en PDF avec votre candidature. Si elle n’est plus en ligne, vous pouvez toujours relire la description du poste et les compétences demandées avant un entretien.</p></article>
+        </div>
       </div>
     </section>
   </main>
